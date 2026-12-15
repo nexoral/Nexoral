@@ -15,6 +15,8 @@ export interface ProjectCatalogEntry {
   summary: string;
   /** How you get it: npm, Docker, Go, GitHub Action, web. */
   distribution: string;
+  /** Explicit INR pricing label for Cashfree / public transparency. */
+  pricing: string;
 }
 
 export const CATEGORY_LABELS: Record<ProjectCategory, string> = {
@@ -65,6 +67,7 @@ export const PROJECT_CATALOG: ProjectCatalogEntry[] = [
     summary:
       "Enterprise SaaS control plane deploying Cloudflare Worker load balancers in ~90 seconds. 7 routing algorithms, active health checks, AI agent provisioning, and zero server maintenance.",
     distribution: "Cloud SaaS",
+    pricing: "₹0/month (Free Tier) · ₹299/month (Pro Plan)",
   },
   {
     repo: "AxioDB",
@@ -79,6 +82,7 @@ export const PROJECT_CATALOG: ProjectCatalogEntry[] = [
     summary:
       "High-performance embedded database for Node.js 20+ and Bun. MongoDB-style query engine, ACID transactions, and encryption with zero native compilation dependencies.",
     distribution: "npm",
+    pricing: "₹0 (Free & Open Source)",
   },
   {
     repo: "ContainDB",
@@ -89,6 +93,7 @@ export const PROJECT_CATALOG: ProjectCatalogEntry[] = [
     summary:
       "High-velocity Go CLI automating containerized database lifecycle (PostgreSQL, MySQL, Redis, MongoDB, MariaDB) with zero Docker Compose friction.",
     distribution: "Go / Binary",
+    pricing: "₹0 (Free & Open Source)",
   },
   {
     repo: "NexoralDNS",
@@ -101,6 +106,7 @@ export const PROJECT_CATALOG: ProjectCatalogEntry[] = [
     summary:
       "Docker-based intelligent LAN DNS management and traffic inspection engine with custom routing, local caching, query filtering, and real-time network telemetry.",
     distribution: "Docker",
+    pricing: "₹0 (Free & Open Source)",
   },
 ];
 
