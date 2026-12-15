@@ -156,12 +156,13 @@ export const FOOTER_LINKS = {
     { href: "/about", label: "About Nexoral" },
     { href: "/founder", label: "Founder Profile" },
     { href: "/support", label: "Enterprise & Credits" },
-    { href: "/contact", label: "Inquiries & Contact" },
+    { href: "/contact", label: "Contact Us" },
     { href: "/license", label: "Open-Source Licenses" },
   ],
   legal: [
-    { href: "/privacy", label: "Privacy Notice" },
-    { href: "/terms", label: "Terms of Service" },
+    { href: "/terms", label: "Terms & Conditions" },
+    { href: "/refund-policy", label: "Refunds & Cancellations" },
+    { href: "/privacy", label: "Privacy Policy" },
     { href: "/data-protection", label: "DPDPA 2023 & Grievance" },
   ],
 };

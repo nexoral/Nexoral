@@ -55,6 +55,11 @@ export function ProductCard({ project }: { project: ProjectView }) {
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground line-clamp-3">
           {project.summary}
         </p>
+
+        {/* Explicit INR Pricing */}
+        <div className="mt-4 inline-flex items-center gap-2 rounded-lg border border-blue-500/15 bg-blue-50/70 px-3 py-1.5 text-xs font-mono font-medium text-slate-800">
+          <span>{project.pricing}</span>
+        </div>
       </div>
 
       {/* Meta & Actions */}

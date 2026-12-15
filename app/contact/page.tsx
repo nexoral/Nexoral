@@ -108,12 +108,12 @@ export default function ContactPage() {
 
             <dl className="mt-5 divide-y divide-black/[0.06]">
               {[
-                { term: "Legal Entity", value: COMPANY.legalName },
+                { term: "Legal Operator Name", value: "ANKAN SAHA" },
+                { term: "Brand Name", value: "Nexoral Systems (nexoral.in)" },
+                { term: "Support Email", value: CONTACT.founder },
+                { term: "Location", value: "Ranaghat, West Bengal, India" },
                 { term: "Classification", value: COMPANY.incorporationStatus },
-                { term: "Registration Document", value: COMPANY.incorporationCert },
                 { term: "Incorporated", value: COMPANY.foundedLabel },
-                { term: "Headquarters", value: COMPANY.location },
-                { term: "Lead Officer", value: `${COMPANY.owner} (${COMPANY.ownerRole})` },
                 { term: "DPDPA Grievance SLA", value: `Within ${COMPLIANCE.responseSlaDays} days (Statutory)` },
               ].map((row) => (
                 <div key={row.term} className="flex items-baseline justify-between gap-4 py-3 text-xs">

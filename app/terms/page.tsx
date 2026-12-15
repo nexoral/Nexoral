@@ -17,16 +17,17 @@ export default function TermsPage() {
     <Section className="pt-16 sm:pt-20 lg:pt-24">
       <div className="w-full">
         <PageTitle
-          title="Terms of use"
-          description={`These terms apply to your use of nexoral.in. Effective ${COMPLIANCE.noticeEffective}.`}
+          title="Terms &amp; Conditions"
+          description={`These terms apply to your use of nexoral.in and Nexoral Systems products. Effective ${COMPLIANCE.noticeEffective}.`}
         />
       </div>
 
       <div className="mt-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-14 items-start">
         <div className="prose-legal">
           <p>
-            This website is operated by {COMPANY.legalName} ({COMPANY.incorporationStatus}), directed by {COMPANY.owner} ({COMPANY.ownerRole}). By using
-            the site you agree to these terms. If you do not agree, please do not use the site.
+            Nexoral Systems (&ldquo;nexoral.in&rdquo;) and its products (including EdgeBalancer) are owned and
+            operated by ANKAN SAHA ({COMPANY.incorporationStatus}). By using the site or our services,
+            you agree to these Terms &amp; Conditions. If you do not agree, please do not use the site.
           </p>
 
           <h2>Using the site</h2>
@@ -40,6 +41,15 @@ export default function TermsPage() {
           <p>
             The text, layout and brand of this website belong to {COMPANY.legalName}. You may quote or
             share it with attribution. This does not apply to the software, which is covered below.
+          </p>
+
+          <h2>Paid SaaS plans &amp; INR billing</h2>
+          <p>
+            Paid SaaS plans for EdgeBalancer (such as the ₹299/month Pro Plan) are billed in Indian
+            Rupees (INR, ₹) and processed via authorized payment gateway partners such as Cashfree
+            Payments. Free &amp; open-source tools (AxioDB, ContainDB, NexoralDNS, and EdgeBalancer
+            Free Tier) carry a ₹0 charge. For refunds and cancellations, see our{" "}
+            <Link href="/refund-policy">Refunds &amp; Cancellations Policy</Link>.
           </p>
 
           <h2>Software licenses</h2>
@@ -86,8 +96,8 @@ export default function TermsPage() {
 
           <h2>Contact</h2>
           <p>
-            Questions about these terms? Email{" "}
-            <a href={`mailto:${CONTACT.general}`}>{CONTACT.general}</a>.
+            For billing, subscription, and legal notices or questions about these terms, contact ANKAN
+            SAHA at <a href={`mailto:${CONTACT.founder}`}>{CONTACT.founder}</a>.
           </p>
         </div>
 
@@ -101,12 +111,12 @@ export default function TermsPage() {
 
             <dl className="mt-4 divide-y divide-black/[0.06] text-xs">
               {[
-                { term: "Operating Entity", value: COMPANY.legalName },
-                { term: "Classification", value: COMPANY.incorporationStatus },
-                { term: "Jurisdiction", value: COMPANY.location },
+                { term: "Legal Operator", value: "ANKAN SAHA" },
+                { term: "Brand Entity", value: COMPANY.legalName },
+                { term: "Billing Currency", value: "INR (₹)" },
                 { term: "Governing Law", value: "Laws of India (West Bengal)" },
                 { term: "Open Source Code", value: "MIT & GPL-3.0 (Independent)" },
-                { term: "Corporate Contact", value: CONTACT.general },
+                { term: "Billing & Legal Email", value: CONTACT.founder },
               ].map((item) => (
                 <div key={item.term} className="flex items-baseline justify-between gap-4 py-2.5">
                   <dt className="text-muted-foreground font-mono">{item.term}</dt>

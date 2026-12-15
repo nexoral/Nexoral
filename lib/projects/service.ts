@@ -32,6 +32,7 @@ export interface ProjectView {
   order: number;
   summary: string;
   distribution: string;
+  pricing: string;
   docsUrl?: string;
   liveUrl?: string;
   npm: NpmDownloads | null;
@@ -70,6 +71,7 @@ function withCatalog(project: Project, npm: NpmDownloads | null): ProjectView {
     order: entry?.order ?? 999,
     summary: entry?.summary ?? project.description,
     distribution: entry?.distribution ?? "Source",
+    pricing: entry?.pricing ?? "₹0 (Free & Open Source)",
     docsUrl: entry?.docsUrl,
     liveUrl: entry?.liveUrl,
     npm,

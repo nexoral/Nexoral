@@ -41,9 +41,10 @@ export default function PrivacyPage() {
 
         <h2>Who is responsible</h2>
         <p>
-          {COMPANY.legalName} ({COMPANY.incorporationStatus}), directed by {COMPANY.owner} ({COMPANY.ownerRole}), is the Data Fiduciary for any
-          personal data processed through this website. Questions and requests go to the contact
-          listed at the end of this notice.
+          ANKAN SAHA (<a href={`mailto:${CONTACT.founder}`}>{CONTACT.founder}</a>) is the operator
+          and data controller (Data Fiduciary) for {COMPANY.legalName} (nexoral.in) and any personal
+          data processed through this website. Questions and requests go to{" "}
+          <a href={`mailto:${CONTACT.founder}`}>{CONTACT.founder}</a>.
         </p>
 
         <h2>What we collect and why</h2>
@@ -81,6 +82,11 @@ export default function PrivacyPage() {
         <ul>
           <li>Our website hosting provider, which serves the pages and keeps security logs.</li>
           <li>Our email provider, which delivers and stores messages you send to us.</li>
+          <li>
+            Third-party payment gateway partners (such as Cashfree Payments), through which online
+            payments for paid SaaS plans are processed securely. We do not store full card, UPI, or
+            banking credentials on our servers.
+          </li>
         </ul>
         <p>
           Both are only permitted to process data to provide their service to us, under terms that
@@ -166,12 +172,12 @@ export default function PrivacyPage() {
 
           <dl className="mt-4 divide-y divide-black/[0.06] text-xs">
             {[
-              { term: "Data Fiduciary", value: COMPANY.legalName },
+              { term: "Operator & Controller", value: "ANKAN SAHA" },
+              { term: "Contact Email", value: CONTACT.founder },
               { term: "Governing Law", value: "DPDPA 2023 & Rules 2025" },
               { term: "Notice Version", value: `v${COMPLIANCE.noticeVersion}` },
               { term: "Effective Date", value: COMPLIANCE.noticeEffective },
               { term: "Analytics / Ads", value: "None (Zero Tracking)" },
-              { term: "Grievance Officer", value: COMPLIANCE.officerName },
               { term: "Statutory SLA", value: `Within ${COMPLIANCE.responseSlaDays} days` },
             ].map((item) => (
               <div key={item.term} className="flex items-baseline justify-between gap-4 py-2.5">

@@ -147,7 +147,7 @@ export default async function Home() {
                   {
                     name: "EdgeBalancer",
                     tag: "Cloudflare Edge Router",
-                    desc: "Autonomous multi-origin worker load balancer in ~90 seconds.",
+                    desc: "₹0/month (Free Tier) · ₹299/month (Pro Plan) — Autonomous multi-origin load balancer.",
                     badge: "Paid SaaS",
                     href: "/projects/edgebalancer",
                   },

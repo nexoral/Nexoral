@@ -25,6 +25,7 @@ export function Footer() {
               Engineering high-performance developer primitives and serverless edge control planes.
             </p>
             <div className="mt-4 flex flex-col gap-1 text-xs text-muted-foreground/80 font-mono">
+              <span>Operated by ANKAN SAHA</span>
               <span>Jurisdiction: {COMPANY.location}</span>
               <span>Model: {COMPANY.businessModel}</span>
             </div>
@@ -33,7 +34,7 @@ export function Footer() {
                 { href: SOCIALS.github, label: "GitHub", external: true },
                 { href: SOCIALS.edgeBalancer, label: "EdgeBalancer", external: true },
                 { href: SOCIALS.sponsor, label: "GitHub Sponsors", external: true },
-                { href: `mailto:${CONTACT.general}`, label: CONTACT.general, external: false },
+                { href: `mailto:${CONTACT.founder}`, label: CONTACT.founder, external: false },
               ].map((item) => (
                 <li key={item.label}>
                   <a
@@ -71,10 +72,15 @@ export function Footer() {
       <div className="border-t border-black/[0.06] bg-slate-100/70">
         <div className="shell flex flex-col gap-3 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {COMPANY.foundedLabel}–{year} {COMPANY.legalName}. {COMPANY.incorporationStatus}. All rights reserved.
+            © {COMPANY.foundedLabel}–{year} {COMPANY.legalName} · Operated by ANKAN SAHA. All rights reserved.
           </p>
           <p className="sm:text-right">
-            DPDPA 2023 Statutory Compliance · Grievance Officer:{" "}
+            Support:{" "}
+            <a href={`mailto:${CONTACT.founder}`} className="text-primary hover:underline">
+              {CONTACT.founder}
+            </a>
+            {" · "}
+            DPDPA 2023 Grievance Officer:{" "}
             <a href={`mailto:${COMPLIANCE.email}`} className="text-primary hover:underline">
               {COMPLIANCE.email}
             </a>
